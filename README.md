@@ -104,6 +104,7 @@ data/                     EMPTY in the public repository (see the note above)
 | `27_exploratory_family_decision_times.py` | **new**: multiple-testing correction for the exploratory family; decision times |
 | `28_likert_factor_structure.py` | **new**: factor structure of the Likert scale; a direct visibility check |
 | `29_key_player_counterfactual.py` | **new**: who should sit at the centre? Leontief equilibrium under each assignment |
+| `30_paper_tables_figures.py` | extra numbers and the centre-role figure for the working paper (price elasticity, Leontief proportion, two-sided power table) |
 
 ## 4. How to run
 

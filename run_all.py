@@ -15,7 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 ORDER = ["00", "01", "02", "03", "03b", "04", "05", "05b", "06", "07", "08", "09", "10", "11",
          "12", "13", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26",
-         "27", "28", "29", "14"]          # figures (14) last, because they read later results
+         "27", "28", "29", "14", "30"]          # figures (14) last, because they read later results
 EXTRA_ARGS = {"05b": [["A", "200"], ["B", "200"]]}   # the bootstrap runs twice
 
 wanted = sys.argv[1:]

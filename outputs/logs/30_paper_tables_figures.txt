@@ -1,0 +1,14 @@
+(a) PPML: elasticity w.r.t. the price of giving -0.045 (s.e. 0.049); w.r.t. full income 0.319 (s.e. 0.150)
+(b) X/c at periphery relative to a regular member: +3.9% (randomization p 0.383)
+(b) X/c at center relative to a regular member: -9.5% (randomization p 0.046)
+(c) Spearman correlation of donation share and regular giving share: 0.092 (p 0.174, n = 218)
+(d) Power table (two-sided 5%, 74 groups):
+   sigma   lam    LmC  pow_LmC    LmK  pow_LmK    CmK  pow_CmK    dSE  pow_dSE
+0   0.10  0.00  0.308    0.303  0.433    0.540  0.125    0.079  0.015    0.182
+1   0.25  0.00  0.811    0.967  1.141    1.000  0.330    0.257  0.040    0.789
+2   0.50  0.00  1.771    1.000  2.492    1.000  0.722    0.814  0.087    1.000
+3   1.00  0.00  4.248    1.000  5.979    1.000  1.731    1.000  0.210    1.000
+4   0.10  0.25  1.124    1.000  0.942    0.994 -0.182    0.111  0.013    0.144
+5   0.10  1.00  2.466    1.000  1.968    1.000 -0.498    0.504  0.022    0.319
+    group-level s.d.: {'LmC': 1.836, 'LmK': 1.81, 'CmK': 2.176, 'dSE': 0.125} | MDE (80%): {'LmC': 0.598, 'LmK': 0.59, 'CmK': 0.709, 'dSE': 0.041}
+(e) Figure written: fig_centre_role.png (360 centre decisions with a previous leaf observation)

@@ -1,0 +1,12 @@
+Normalized SE: {'control': 0.401, 'cycle': 0.414, 'star': 0.435} | Friedman p = 0.084
+Star - regular nSE: +0.0274 (p 0.064); TOST +-0.05 p = 0.061; 90% CI [0.003, 0.052]
+nSE_star_control {'diff': 0.0343, 'p': 0.0363, 'ci90': [0.0076, 0.061]}
+nSE_star_cycle {'diff': 0.0204, 'p': 0.2164, 'ci90': [-0.0067, 0.0475]}
+nSE_cycle_control {'diff': 0.0139, 'p': 0.3351, 'ci90': [-0.0098, 0.0376]}
+Average contribution, Star - regular: +0.275 tokens (p 0.178)
+Network effect with block-order and group fixed effects (total): {'cycle]': '0.7716 (s.e. 0.6705, p 0.250)', 'star]': '1.1424 (s.e. 0.8216, p 0.164)'}
+Network effect with block-order and group fixed effects (nSE): {'cycle]': '0.0170 (s.e. 0.0151, p 0.260)', 'star]': '0.0343 (s.e. 0.0191, p 0.072)'}
+First block (between groups): group total by network {'control': 21.9, 'cycle': 20.43, 'star': 19.1} | Kruskal-Wallis p = 0.472 | nSE {'control': 0.487, 'cycle': 0.454, 'star': 0.425}
+Efficiency wedge: the centre gives 0.347 of Star contributions; nSE observed 0.435, equal split 0.426, centre first 0.651
+Decision time relative to Control (exploratory): {'cyc': '+17.5% (p 9.76e-14)', 'leaf': '+23.7% (p 1.42e-18)', 'centre': '+33.4% (p 1.45e-23)'}
+Within-group s.d. of contributions: {'control': 2.933, 'cycle': 3.15, 'star': 3.274} | Star - regular +0.232 (p 0.071)

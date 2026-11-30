@@ -1,0 +1,31 @@
+[female] women (1) vs men (0) (n = 124 / 91)
+   leaf_minus_centre      group 0: -0.503 (s.e. 0.365) | group 1: -0.421 (s.e. 0.237) | difference p 0.838
+   leaf_minus_regular     group 0: +0.049 (s.e. 0.337) | group 1: +0.091 (s.e. 0.221) | difference p 0.909
+   centre_minus_regular   group 0: +0.552 (s.e. 0.373) | group 1: +0.513 (s.e. 0.300) | difference p 0.921
+   log odds: D1 0.103 vs 0.099 (p 0.955); D2 -0.787 vs -0.670 (p 0.087) -> sigma(lambda = 0) -0.14 vs 0.03
+[stem] STEM (1) vs other (0) (n = 65 / 153)
+   leaf_minus_centre      group 0: -0.399 (s.e. 0.268) | group 1: -0.456 (s.e. 0.414) | difference p 0.908
+   leaf_minus_regular     group 0: +0.347 (s.e. 0.246) | group 1: -0.472 (s.e. 0.357) | difference p 0.064
+   centre_minus_regular   group 0: +0.746 (s.e. 0.316) | group 1: -0.016 (s.e. 0.442) | difference p 0.148
+   log odds: D1 0.129 vs 0.023 (p 0.312); D2 -0.641 vs -0.877 (p 0.025) -> sigma(lambda = 0) 0.08 vs -0.26
+[hass] humanities/social (1) vs other (0) (n = 46 / 172)
+   leaf_minus_centre      group 0: -0.445 (s.e. 0.248) | group 1: -0.307 (s.e. 0.538) | difference p 0.818
+   leaf_minus_regular     group 0: -0.050 (s.e. 0.218) | group 1: +0.682 (s.e. 0.502) | difference p 0.180
+   centre_minus_regular   group 0: +0.395 (s.e. 0.281) | group 1: +0.989 (s.e. 0.514) | difference p 0.263
+   log odds: D1 0.063 vs 0.222 (p 0.114); D2 -0.752 vs -0.553 (p 0.023) -> sigma(lambda = 0) -0.09 vs 0.20
+[senior] years 3-4 (1) vs 1-2 (0) (n = 150 / 68)
+   leaf_minus_centre      group 0: -0.515 (s.e. 0.359) | group 1: -0.371 (s.e. 0.278) | difference p 0.749
+   leaf_minus_regular     group 0: +0.019 (s.e. 0.310) | group 1: +0.143 (s.e. 0.247) | difference p 0.734
+   centre_minus_regular   group 0: +0.534 (s.e. 0.449) | group 1: +0.514 (s.e. 0.306) | difference p 0.969
+   log odds: D1 0.135 vs 0.083 (p 0.573); D2 -0.755 vs -0.684 (p 0.353) -> sigma(lambda = 0) -0.09 vs 0.01
+[high_comp] composite above median (1) vs below (0) (n = 109 / 109)
+   leaf_minus_centre      group 0: -0.661 (s.e. 0.327) | group 1: -0.171 (s.e. 0.288) | difference p 0.251
+   leaf_minus_regular     group 0: -0.007 (s.e. 0.298) | group 1: +0.214 (s.e. 0.257) | difference p 0.548
+   centre_minus_regular   group 0: +0.653 (s.e. 0.350) | group 1: +0.385 (s.e. 0.315) | difference p 0.495
+   log odds: D1 0.121 vs 0.080 (p 0.531); D2 -0.739 vs -0.676 (p 0.435) -> sigma(lambda = 0) -0.07 vs 0.02
+[high_risk] risk above median (1) vs below (0) (n = 56 / 162)
+   leaf_minus_centre      group 0: -0.368 (s.e. 0.257) | group 1: -0.554 (s.e. 0.468) | difference p 0.730
+   leaf_minus_regular     group 0: -0.072 (s.e. 0.211) | group 1: +0.614 (s.e. 0.453) | difference p 0.150
+   centre_minus_regular   group 0: +0.296 (s.e. 0.289) | group 1: +1.168 (s.e. 0.523) | difference p 0.127
+   log odds: D1 0.046 vs 0.256 (p 0.111); D2 -0.720 vs -0.668 (p 0.651) -> sigma(lambda = 0) -0.04 vs 0.04
+Smallest interaction p-values (raw -> Holm over 30 tests): {'hass:D2': '0.023 -> 0.701', 'stem:D2': '0.025 -> 0.733', 'stem:leaf_minus_regular': '0.064 -> 1.000', 'female:D2': '0.087 -> 1.000', 'high_risk:D1': '0.111 -> 1.000'}

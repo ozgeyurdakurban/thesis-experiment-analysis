@@ -1,0 +1,14 @@
+Structural model: 219 participants, 3927 decisions
+
+[A] model of Chapter 2
+  sigma (lambda = 0) = 0.0014 (Hessian s.e. 0.054); psi = 0.000; logL -10231.95
+  CES domain: sigma 0.0012, lambda 0.0000 | logL Leontief -10231.95 | logL Cobb-Douglas -10390.12
+  LR sigma = 1: 316.3 (p 9.1e-71); LR sigma = 0: 0.001 (p 0.490); LR lambda = 0: -0.000 (p 1.000)
+  95% profile interval for sigma [-0.105, 0.108]; one-sided 95% bound on lambda 0.0400
+
+[B] with a centre shift psi
+  sigma (lambda = 0) = 0.0333 (Hessian s.e. 0.055); psi = 0.152; logL -10227.45
+  CES domain: sigma 0.0300, lambda 0.0047 | logL Leontief -10227.63 | logL Cobb-Douglas -10371.23
+  LR sigma = 1: 287.6 (p 1.7e-64); LR sigma = 0: 0.361 (p 0.274); LR lambda = 0: 0.000 (p 0.499)
+  95% profile interval for sigma [-0.075, 0.142]; one-sided 95% bound on lambda 0.1981
+  LR psi = 0: 9.00 (p 0.0027)

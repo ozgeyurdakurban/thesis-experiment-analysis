@@ -1,0 +1,86 @@
+{
+ "family": {
+  "norm transmission (centre watched as leaf -> own centre giving)": {
+   "raw": 0.016084996678948173,
+   "holm": 0.15911884543574298,
+   "bh": 0.06808780721083517
+  },
+  "placebo: watched centre vs unwatched leaf": {
+   "raw": 0.05918006017471522,
+   "holm": 0.3550803610482913,
+   "bh": 0.10906239316800237
+  },
+  "within-block trend of the centre surplus": {
+   "raw": 0.6037002506440869,
+   "holm": 1.0,
+   "bh": 0.6707780562712077
+  },
+  "gender difference in D1": {
+   "raw": 0.7268698897587421,
+   "holm": 1.0,
+   "bh": 0.7268698897587421
+  },
+  "leaf reacts to observed centre": {
+   "raw": 0.241312897560246,
+   "holm": 0.7298766831810073,
+   "bh": 0.30164112195030746
+  },
+  "leaf: observed centre vs unobserved leaf": {
+   "raw": 0.050704379759705105,
+   "holm": 0.35493065831793574,
+   "bh": 0.10906239316800237
+  },
+  "hurdle: centre gives more when giving": {
+   "raw": 0.015911884543574298,
+   "holm": 0.15911884543574298,
+   "bh": 0.06808780721083517
+  },
+  "hurdle: centre gives zero less often": {
+   "raw": 0.18246917079525182,
+   "holm": 0.7298766831810073,
+   "bh": 0.26067024399321687
+  },
+  "centre shift differs by Star order": {
+   "raw": 0.06543743590080142,
+   "holm": 0.3550803610482913,
+   "bh": 0.10906239316800237
+  },
+  "centre shift: last minus first Star block": {
+   "raw": 0.020426342163250552,
+   "holm": 0.16341073730600442,
+   "bh": 0.06808780721083517
+  }
+ },
+ "time_by_position": {
+  "cyc": {
+   "pct": 0.1751535141983298,
+   "p": 9.76230609881055e-14
+  },
+  "leaf": {
+   "pct": 0.2373990566542774,
+   "p": 1.4172284230617912e-18
+  },
+  "centre": {
+   "pct": 0.33421782090368346,
+   "p": 1.4479622990525067e-23
+  }
+ },
+ "slow_more_generous": {
+  "coef": 0.2713160882272034,
+  "se": 0.05909185077502627,
+  "p": 4.40219585670469e-06
+ },
+ "surplus_by_speed": {
+  "fast": 0.4880964213504455,
+  "se_fast": 0.3787132548146269,
+  "slow": 0.287134584606033,
+  "se_slow": 0.29689580247823427,
+  "p_difference": 0.6771400761562605
+ },
+ "first_round": {
+  "coef": -0.5645802005863735,
+  "se": 0.28361438485966706,
+  "p": 0.046518128100755,
+  "n": 219
+ }
+}

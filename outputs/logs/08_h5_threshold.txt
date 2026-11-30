@@ -1,0 +1,7 @@
+Pairs: 864 in 72 groups; centre gives more in 46.1%, the same in 11.8%
+lo_regular: slope 3.431 (s.e. 0.476, p 0.0000); zero crossing -0.104 (s.e. 0.065); logit slope 1.357 (p 0.0000)
+comp3     : slope 0.771 (s.e. 0.279, p 0.0058); zero crossing -0.515 (s.e. 0.352); logit slope 0.297 (p 0.0018)
+dict_lo   : slope 0.111 (s.e. 0.090, p 0.2191); zero crossing -3.573 (s.e. 3.696); logit slope 0.038 (p 0.1847)
+ORIV: slope 4.557 (95% CI [3.35, 5.83]); zero crossing -0.078 (95% CI [-0.18, 0.01]); first stage 0.600 (F 98)
+Model thresholds: log T = 0 at the Leontief end (lambda = 0); log T = log 2 = 0.693 at Cobb-Douglas
+Centre - leaf by tercile of the centre's composite: {'low': -0.2013888888888889, 'middle': 0.5868055555555556, 'high': 0.8055555555555556}

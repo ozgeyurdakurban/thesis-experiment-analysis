@@ -1,0 +1,8 @@
+comp4              +1 s.d.: +0.694 (s.e. 0.186, p 0.0002)
+comp3              +1 s.d.: +0.662 (s.e. 0.179, p 0.0002)
+pc1                +1 s.d.: +0.675 (s.e. 0.186, p 0.0003)
+loo_z_likert       +1 s.d.: +0.672 (s.e. 0.184, p 0.0003)
+loo_z_anchor       +1 s.d.: +0.726 (s.e. 0.184, p 0.0001)
+loo_z_svo          +1 s.d.: +0.577 (s.e. 0.192, p 0.0026)
+loo_z_dict_share   +1 s.d.: +0.662 (s.e. 0.179, p 0.0002)
+PC1 loadings: {'z_likert': np.float64(0.592), 'z_anchor': np.float64(0.583), 'z_svo': np.float64(0.445), 'z_dict_share': np.float64(0.334)} | share of variance explained 0.550

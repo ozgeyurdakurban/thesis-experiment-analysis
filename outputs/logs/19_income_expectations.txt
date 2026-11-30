@@ -1,0 +1,6 @@
+current  : sigma 0.027 (s.e. 0.061); logL -8433.21 | LR vs Cobb-Douglas 239.4 | LR vs Leontief 0.19 | 3240 decisions
+lagged   : sigma 0.045 (s.e. 0.060); logL -8386.45 | LR vs Cobb-Douglas 240.7 | LR vs Leontief 0.57 | 3240 decisions
+endowment: sigma -0.137 (s.e. 0.064); logL -8369.70 | LR vs Cobb-Douglas 296.4 | LR vs Leontief 4.59 | 3240 decisions
+Vuong current vs lagged: total logL difference -46.8, z = -4.52 (p 6.14e-06); group-clustered t = -4.30 (p 5.39e-05); 26% of people fit better with current
+Vuong current vs endowment: total logL difference -63.5, z = -5.29 (p 1.25e-07); group-clustered t = -3.74 (p 0.000366); 34% of people fit better with current
+Vuong lagged vs endowment: total logL difference -16.7, z = -1.28 (p 0.199); group-clustered t = -1.09 (p 0.278); 46% of people fit better with lagged

@@ -1,0 +1,103 @@
+{
+ "wild_session": {
+  "H3 leaf - centre": {
+   "coef": -0.4065315315315396,
+   "se_group": 0.2198582339413198,
+   "p_group": 0.06444884372552202,
+   "se_session": 0.18571159762315528,
+   "p_session_CR1": 0.028593378755849167,
+   "p_wild_webb_session": 0.07903951975987994
+  },
+  "H4 leaf - regular": {
+   "coef": 0.11639239000074994,
+   "se_group": 0.20494621759663975,
+   "p_group": 0.5700914971737959,
+   "se_session": 0.20483796878471214,
+   "p_session_CR1": 0.5698877160169914,
+   "p_wild_webb_session": 0.5617808904452226
+  },
+  "centre - regular": {
+   "coef": 0.5229239215322872,
+   "se_group": 0.2641110240435273,
+   "p_group": 0.047710296340624035,
+   "se_session": 0.27840639613734774,
+   "p_session_CR1": 0.06034348212776609,
+   "p_wild_webb_session": 0.10205102551275638
+  },
+  "H2 Cycle - Control": {
+   "coef": 0.257663118911319,
+   "se_group": 0.18601341460857415,
+   "p_group": 0.16599569709297124,
+   "se_session": 0.1807215158413282,
+   "p_session_CR1": 0.15394144861535658,
+   "p_wild_webb_session": 0.192096048024012
+  },
+  "H1 composite (+1 s.d.)": {
+   "coef": 0.6617025843439526,
+   "se_group": 0.17874615752122555,
+   "p_group": 0.00021398065693943892,
+   "se_session": 0.22305139599318413,
+   "p_session_CR1": 0.003011198289836385,
+   "p_wild_webb_session": 0.0005002501250625312
+  },
+  "H6 slope (person FE)": {
+   "coef": 0.20853083203538111,
+   "se_group": 0.0336450714873955,
+   "p_group": 5.719940457668227e-10,
+   "se_session": 0.032500713331707176,
+   "p_session_CR1": 1.3972478162101853e-10,
+   "p_wild_webb_session": 0.0010005002501250625
+  }
+ },
+ "exact_session": {
+  "H3 leaf - centre (tokens)": {
+   "mean_of_session_means": -0.3175830046022353,
+   "p_exact": 0.0318603515625,
+   "side": "less",
+   "positive_sessions": 6,
+   "sessions": 13
+  },
+  "H4 leaf - regular (tokens)": {
+   "mean_of_session_means": 0.12666831032215634,
+   "p_exact": 0.673828125,
+   "side": "less",
+   "positive_sessions": 8,
+   "sessions": 13
+  },
+  "centre - regular (tokens)": {
+   "mean_of_session_means": 0.44425131492439174,
+   "p_exact": 0.15771484375,
+   "side": "two",
+   "positive_sessions": 10,
+   "sessions": 13
+  },
+  "H2 Cycle - Control (tokens)": {
+   "mean_of_session_means": 0.13790543502081962,
+   "p_exact": 0.461669921875,
+   "side": "two",
+   "positive_sessions": 8,
+   "sessions": 13
+  },
+  "H7 D1 > 0": {
+   "mean_of_session_means": 0.07602359167840883,
+   "p_exact": 0.083251953125,
+   "side": "greater",
+   "positive_sessions": 10,
+   "sessions": 13
+  },
+  "H7 D2 + log 2 (corner test)": {
+   "mean_of_session_means": -0.031249792260698652,
+   "p_exact": 0.60791015625,
+   "side": "two",
+   "positive_sessions": 5,
+   "sessions": 13
+  },
+  "H7 D2 < 0 (sigma < 1)": {
+   "mean_of_session_means": -0.7243969728206441,
+   "p_exact": 0.0001220703125,
+   "side": "less",
+   "positive_sessions": 0,
+   "sessions": 13
+  }
+ }
+}

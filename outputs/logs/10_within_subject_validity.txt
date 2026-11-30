@@ -1,0 +1,9 @@
+Period: block means {1: 6.821, 2: 6.101, 3: 5.688} | F p = 5.6e-07, Friedman p = 4.9e-06
+Sequence: F test (session fixed effects) p = 0.662, permutation p = 0.668
+Carry-over (previous block's network, group fixed effects): joint p = 0.823 {'cycle]': -0.192, 'star]': -0.115}
+Treatment x period interaction p = 0.658
+Restart (jump from round 6 to round 1 of the next block): +0.658 tokens, Wilcoxon p = 0.00077
+First block only: leaf share 0.080 (27 groups), regular share 0.163 (47 groups) -> sigma(lambda = 0) = -0.159, bootstrap 95% [-0.37, 0.05]
+Sigma from leaf vs centre inside the Star block, by Star order: [(1, np.float64(-0.004)), (2, np.float64(-0.075)), (3, np.float64(-0.329))]
+Sigma from leaf vs regular, by Star order (contains the period effect): [(1, np.float64(0.192)), (2, np.float64(-0.0)), (3, np.float64(-0.189))]
+Mauchly W = 0.985, p = 0.571, Greenhouse-Geisser epsilon = 0.985

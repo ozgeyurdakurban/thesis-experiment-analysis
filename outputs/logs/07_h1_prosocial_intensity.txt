@@ -1,0 +1,10 @@
+Own z_dict   : +0.355 (s.e. 0.194, p 0.0674; wild p 0.0951) | first round +0.510 (p 0.0687)
+Own z_dictlo : +0.355 (s.e. 0.196, p 0.0699; wild p 0.0971) | first round +0.569 (p 0.0382)
+Own dict_full: +0.612 (s.e. 0.352, p 0.0817; wild p 0.1011) | first round +1.270 (p 0.0058)
+Own z_comp3  : +0.662 (s.e. 0.179, p 0.0002; wild p 0.0020) | first round +0.835 (p 0.0013)
+Own z_comp4  : +0.694 (s.e. 0.186, p 0.0002; wild p 0.0010) | first round +0.893 (p 0.0007)
+Entered together: dictator +0.198 (p 0.286), composite +0.610 (p 0.0009)
+Rank correlation of revealed intensity across positions: {'lo_control~lo_cycle': 0.723, 'lo_control~lo_center': 0.594, 'lo_control~lo_periphery': 0.629}
+Invariance: slope 0.062 (s.e. 0.037), slope = 1 p 3.2e-144 (n = 92); levels imply sigma = -5.83; donation share 0.771 vs game share 0.144
+Cross effect (z_dict): neighbours in Control/Cycle -0.063 (s.e. 0.372); leaf: linked -0.092 vs not linked -0.130 (p 0.767)
+Cross effect (z_comp3): neighbours in Control/Cycle -0.021 (s.e. 0.349); leaf: linked -0.124 vs not linked -0.252 (p 0.256)

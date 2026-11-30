@@ -1,0 +1,24 @@
+KMO = 0.833 (above 0.8 = meritorious); Bartlett chi2 = 779.6, df = 45, p = 1.2e-134
+Eigenvalues: [4.38  1.066 0.904 0.852] | random-data 95th percentiles: [1.451 1.315 1.211 1.137] -> factors retained by parallel analysis: 1
+One factor, loadings: {'pt_b1': np.float64(0.639), 'pt_b2': np.float64(0.638), 'pt_b3': np.float64(0.77), 'pt_b4': np.float64(0.679), 'pt_b5': np.float64(0.586), 'pt_b6': np.float64(0.372), 'pt_b7': np.float64(0.521), 'pt_b8': np.float64(0.684), 'pt_b9': np.float64(0.645), 'pt_b10': np.float64(0.51)}
+Two factors (promax pattern loadings; factor correlation 0.74):
+   pt_b1  +0.51  +0.15
+   pt_b2  +0.92  -0.24
+   pt_b3  +0.42  +0.38
+   pt_b4  +0.53  +0.17
+   pt_b5  +0.69  -0.07
+   pt_b6  +0.52  -0.14
+   pt_b7  +0.37  +0.22
+   pt_b8  -0.25  +1.09
+   pt_b9  +0.08  +0.63
+   pt_b10 +0.51  +0.01
+Likelihood ratio, 2 vs 1 factor: 64.6 (df 9, p 1.7e-10)
+Factor 1 items: ['pt_b1', 'pt_b2', 'pt_b3', 'pt_b4', 'pt_b5', 'pt_b6', 'pt_b7', 'pt_b10'] | Factor 2 items: ['pt_b8', 'pt_b9']
+H1 with factor scores (+1 s.d.): {'F1': '+0.338 (s.e. 0.209, p 0.1066)', 'F2': '+0.286 (s.e. 0.226, p 0.2056)'}
+Centre - leaf (within person) 0.396; change per +1 s.d. of B6 ('being noticed does not matter') +0.174 (s.e. 0.269, p 0.518)
+Mean Star contribution by B6 (0 = below median, 1 = at/above):
+pos      center  periphery
+b6_high                   
+0.0       6.569      6.189
+1.0       6.975      6.566
+Person-level D1 on B6: +0.042 per scale point (p 0.102), n = 203

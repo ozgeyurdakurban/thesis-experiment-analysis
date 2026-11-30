@@ -1,0 +1,1 @@
+A: 200 repetitions; sigma bootstrap s.e. 0.086, 95% interval [-0.141, 0.162]; psi s.e. 0.000, 95% interval [0.000, 0.000], share psi <= 0: 1.000

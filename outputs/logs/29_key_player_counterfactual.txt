@@ -1,0 +1,5 @@
+Leontief counterfactual on 72 groups (kappa from regular blocks):
+  normalized SE: most prosocial at the centre 0.489 | least prosocial at the centre 0.348 | average assignment 0.420 | complete network 0.417
+  best - worst assignment +0.1413 (randomization p 0.0000); best > worst in 100% of groups; the most prosocial centre is the efficient choice in 100% of groups
+  group total contribution: best assignment 19.33 vs worst 18.26 tokens
+  average star assignment - complete network: +0.0028 (p 0.000)

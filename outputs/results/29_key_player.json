@@ -1,0 +1,22 @@
+{
+ "n_groups": 72,
+ "means": {
+  "nse_best": 0.48939647544565656,
+  "nse_worst": 0.34812075111723956,
+  "nse_mean": 0.41966400135369636,
+  "nse_max": 0.48939647544565656,
+  "nse_complete": 0.41682098765429915,
+  "total_best": 19.334679763759304,
+  "total_worst": 18.263933980522324
+ },
+ "best_minus_worst": {
+  "diff": 0.1412757243284169,
+  "p": 0.0,
+  "share_groups_positive": 1.0
+ },
+ "star_mean_minus_complete": {
+  "diff": 0.0028430136993971636,
+  "p": 0.0
+ },
+ "most_prosocial_is_efficient": 1.0
+}

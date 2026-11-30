@@ -1,0 +1,17 @@
+Share of zero contributions by position (modelled separately): {'center': 0.101, 'periphery': 0.112, 'regular': 0.124} | 3461 positive decisions of 217 people
+sigma 0.00: logL -8340.93 | precision kappa 12.5, tremble 0.223, median eta 0.359, tau 0.95
+sigma 0.05: logL -8320.20 | precision kappa 13.4, tremble 0.226, median eta 0.365, tau 0.88
+sigma 0.10: logL -8285.25 | precision kappa 15.4, tremble 0.236, median eta 0.345, tau 0.79
+sigma 0.15: logL -8266.02 | precision kappa 17.0, tremble 0.236, median eta 0.344, tau 0.78
+sigma 0.20: logL -8255.73 | precision kappa 18.6, tremble 0.234, median eta 0.339, tau 0.78
+sigma 0.25: logL -8251.97 | precision kappa 20.2, tremble 0.231, median eta 0.333, tau 0.79
+sigma 0.30: logL -8252.54 | precision kappa 21.6, tremble 0.228, median eta 0.325, tau 0.80
+sigma 0.35: logL -8255.97 | precision kappa 22.8, tremble 0.223, median eta 0.317, tau 0.81
+sigma 0.40: logL -8261.66 | precision kappa 23.8, tremble 0.217, median eta 0.311, tau 0.83
+sigma 0.50: logL -8278.75 | precision kappa 25.9, tremble 0.207, median eta 0.301, tau 0.85
+sigma 0.75: logL -8344.38 | precision kappa 30.3, tremble 0.194, median eta 0.261, tau 0.89
+sigma 1.00: logL -8423.03 | precision kappa 31.7, tremble 0.182, median eta 0.220, tau 0.95
+sigma 1.50: logL -8565.14 | precision kappa 26.6, tremble 0.139, median eta 0.163, tau 1.23
+95% profile interval for sigma (interpolated): [0.224, 0.320]
+Best sigma on the grid: 0.25 | 2 x (logL best - logL Cobb-Douglas) = 342.1 | 2 x (logL best - logL Leontief) = 177.92
+Average POSITIVE contribution by position: observed {'center': 7.54, 'periphery': 7.17, 'regular': 7.09} | best model {'center': 8.22, 'periphery': 9.24, 'regular': 8.19} | Cobb-Douglas {'center': 8.27, 'periphery': 10.27, 'regular': 8.24}

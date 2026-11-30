@@ -1,0 +1,15 @@
+Star predictions for 209 people, 1045 decisions (conditional-cooperation slope from regular blocks: 0.291)
+center    observed 6.84 | leontief 6.29 (RMSE 3.87) | leontief_lag 6.44 (RMSE 3.85) | cobb_douglas 6.29 (RMSE 3.87) | fixed_token 6.28 (RMSE 3.95) | cond_coop 6.42 (RMSE 3.82)
+periphery observed 6.56 | leontief 6.42 (RMSE 3.73) | leontief_lag 6.44 (RMSE 3.64) | cobb_douglas 10.62 (RMSE 5.78) | fixed_token 6.29 (RMSE 3.74) | cond_coop 6.36 (RMSE 3.61)
+Leaf - centre (group average): observed -0.307 | leontief 0.141 | leontief_lag -0.036 | cobb_douglas 4.278 | fixed_token 0.000 | cond_coop -0.098
+Mean squared prediction error: {'leontief': 14.274, 'leontief_lag': 13.776, 'cobb_douglas': 27.268, 'fixed_token': 14.543, 'cond_coop': 13.543}
+leontief vs leontief_lag    MSE difference +0.498 (group t 1.71, p 0.091) | leontief better for 94 of 206 people (Clarke sign test p 0.236)
+leontief vs cobb_douglas    MSE difference -12.994 (group t -8.92, p 0.000) | leontief better for 169 of 208 people (Clarke sign test p 0.000)
+leontief vs fixed_token     MSE difference -0.269 (group t -0.42, p 0.673) | leontief better for 99 of 209 people (Clarke sign test p 0.489)
+leontief vs cond_coop       MSE difference +0.731 (group t 2.68, p 0.009) | leontief better for 92 of 209 people (Clarke sign test p 0.097)
+leontief_lag vs cobb_douglas MSE difference -13.493 (group t -8.52, p 0.000) | leontief_lag better for 171 of 209 people (Clarke sign test p 0.000)
+leontief_lag vs fixed_token MSE difference -0.767 (group t -1.64, p 0.106) | leontief_lag better for 110 of 208 people (Clarke sign test p 0.446)
+leontief_lag vs cond_coop   MSE difference +0.232 (group t 1.71, p 0.092) | leontief_lag better for 96 of 208 people (Clarke sign test p 0.298)
+cobb_douglas vs fixed_token MSE difference +12.725 (group t 7.71, p 0.000) | cobb_douglas better for 38 of 209 people (Clarke sign test p 0.000)
+cobb_douglas vs cond_coop   MSE difference +13.725 (group t 8.91, p 0.000) | cobb_douglas better for 39 of 209 people (Clarke sign test p 0.000)
+fixed_token vs cond_coop    MSE difference +1.000 (group t 2.54, p 0.013) | fixed_token better for 94 of 208 people (Clarke sign test p 0.188)

@@ -1,0 +1,12 @@
+{
+ "checks": {
+  "max |model payoff - recorded payoff|": "0.0",
+  "rows where group total does not match": "0",
+  "rows where neighbourhood total does not match": "0",
+  "rounds as centre per person (should all be 2)": "{2: 222}",
+  "theta equals 1 - beta/d": "True"
+ },
+ "participants": 222,
+ "groups": 74,
+ "decisions": 3996
+}

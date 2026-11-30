@@ -1,0 +1,30 @@
+Cronbach alpha: {'likert': 0.845, 'anchor': 0.49, 'comp4': 0.709, 'comp3': 0.762} | first eigenvalues of the Likert correlations: [4.38 1.07 0.9 ]
+Spearman correlations between measures:
+            likert  anchor   svo  dict_share
+likert        1.00    0.68  0.40        0.22
+anchor        0.68    1.00  0.38        0.21
+svo           0.40    0.38  1.00        0.14
+dict_share    0.22    0.21  0.14        1.00
+Measure -> average contribution, revealed intensity, first round (Spearman):
+       measure  rho_c    p_c  rho_lo   p_lo  rho_r1   p_r1
+0       likert  0.233  0.001   0.239  0.000   0.193  0.005
+1       anchor  0.159  0.020   0.178  0.009   0.192  0.005
+2          svo  0.200  0.003   0.225  0.001   0.179  0.009
+3   dict_share  0.052  0.448   0.113  0.101   0.081  0.241
+4       alt_c1  0.083  0.230   0.113  0.099   0.088  0.202
+5       alt_c2  0.158  0.021   0.171  0.012   0.198  0.004
+6        comp3  0.235  0.001   0.247  0.000   0.211  0.002
+7        comp4  0.223  0.001   0.258  0.000   0.195  0.004
+8        pt_b1  0.169  0.014   0.161  0.019   0.132  0.054
+9        pt_b2  0.150  0.028   0.177  0.010   0.146  0.033
+10       pt_b3  0.131  0.057   0.131  0.056  -0.023  0.738
+11       pt_b4  0.091  0.186   0.099  0.152   0.033  0.627
+12       pt_b5  0.104  0.130   0.129  0.061   0.004  0.949
+13       pt_b6  0.023  0.737  -0.001  0.983   0.076  0.268
+14       pt_b7  0.144  0.036   0.163  0.017   0.209  0.002
+15       pt_b8  0.210  0.002   0.217  0.001   0.116  0.092
+16       pt_b9  0.169  0.013   0.197  0.004   0.217  0.001
+17      pt_b10  0.264  0.000   0.268  0.000   0.211  0.002
+Four measures together (average contribution, session FE): {'z_lik': '+0.307 (p 0.306)', 'z_anc': '-0.023 (p 0.940)', 'z_svo2': '+0.491 (p 0.013)', 'z_dic': '+0.213 (p 0.264)'} | joint p = 0.0043
+ORIV (measure instrumented by the others): {'z_lik': 'OLS 0.687 -> IV 1.035 (s.e. 0.308, F 174)', 'z_anc': 'OLS 0.498 -> IV 1.200 (s.e. 0.329, F 153)', 'z_svo2': 'OLS 0.768 -> IV 1.445 (s.e. 0.503, F 44)', 'z_dic': 'OLS 0.225 -> IV 2.716 (s.e. 0.923, F 20)'}
+Gender (exploratory): women - men contribution +1.047 (p 0.019); given the composite +0.879 (p 0.049); composite difference +0.371 s.d. (p 0.006); donation share difference +0.093

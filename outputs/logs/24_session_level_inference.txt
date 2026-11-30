@@ -1,0 +1,13 @@
+H3 leaf - centre         -0.407 | groups: s.e. 0.220, p 0.0644 | sessions: s.e. 0.186, CR1 p 0.0286, wild (Webb) p 0.0790
+H4 leaf - regular        +0.116 | groups: s.e. 0.205, p 0.5701 | sessions: s.e. 0.205, CR1 p 0.5699, wild (Webb) p 0.5618
+centre - regular         +0.523 | groups: s.e. 0.264, p 0.0477 | sessions: s.e. 0.278, CR1 p 0.0603, wild (Webb) p 0.1021
+H2 Cycle - Control       +0.258 | groups: s.e. 0.186, p 0.1660 | sessions: s.e. 0.181, CR1 p 0.1539, wild (Webb) p 0.1921
+H1 composite (+1 s.d.)   +0.662 | groups: s.e. 0.179, p 0.0002 | sessions: s.e. 0.223, CR1 p 0.0030, wild (Webb) p 0.0005
+H6 slope (person FE)     +0.209 | groups: s.e. 0.034, p 0.0000 | sessions: s.e. 0.033, CR1 p 0.0000, wild (Webb) p 0.0010
+Exact session sign-flip H3 leaf - centre (tokens)      mean -0.318, less p = 0.0319 (6 of 13 sessions positive)
+Exact session sign-flip H4 leaf - regular (tokens)     mean +0.127, less p = 0.6738 (8 of 13 sessions positive)
+Exact session sign-flip centre - regular (tokens)      mean +0.444, two p = 0.1577 (10 of 13 sessions positive)
+Exact session sign-flip H2 Cycle - Control (tokens)    mean +0.138, two p = 0.4617 (8 of 13 sessions positive)
+Exact session sign-flip H7 D1 > 0                      mean +0.076, greater p = 0.0833 (10 of 13 sessions positive)
+Exact session sign-flip H7 D2 + log 2 (corner test)    mean -0.031, two p = 0.6079 (5 of 13 sessions positive)
+Exact session sign-flip H7 D2 < 0 (sigma < 1)          mean -0.724, less p = 0.0001 (0 of 13 sessions positive)

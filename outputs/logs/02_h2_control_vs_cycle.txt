@@ -1,0 +1,8 @@
+tokens: Cycle - Control = +0.2087; randomization p=0.335; t-test p=0.332; Wilcoxon p=0.169; TOST (wide) p=0.0002; TOST (narrow) p=0.0885; 90% CI [-0.147, 0.565]
+share: Cycle - Control = +0.0061; randomization p=0.108; t-test p=0.107; Wilcoxon p=0.118; TOST (wide) p=0.0002; TOST (narrow) p=0.1510; 90% CI [-0.000, 0.012]
+Participant fixed effects: Cycle +0.273 (s.e. 0.184, p 0.138)
+Wild cluster bootstrap p = 0.101
+First block only: {'cycle': 6.809523809523808, 'control': 7.301282051282052, 'mann_whitney_p': 0.9573313033317012}
+Cycle - Control by order (True = Cycle first): {'False': -0.7046783625730992, 'True': 1.1728395061728394} | difference p = 3.6e-07
+
+DECISION for the next steps: POOL

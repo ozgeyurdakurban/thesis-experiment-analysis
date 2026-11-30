@@ -1,0 +1,14 @@
+# --- Data are NEVER uploaded (personal data; ethics approval) ---
+data/raw/
+data/derived/
+*.xlsx
+*.pkl
+*.sqlite3
+# participant-level outputs, if any are ever written outside data/derived
+outputs/**/participant_*
+# --- Python and system clutter ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+outputs/logs/run_*.out

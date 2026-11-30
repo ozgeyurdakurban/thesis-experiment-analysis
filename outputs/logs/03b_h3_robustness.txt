@@ -1,0 +1,8 @@
+(a) Leave one session out: difference from -0.516 to -0.294; one-sided p from 0.008 to 0.082; p < 0.05 in 9 of 13 samples
+(b) Wild cluster bootstrap: t = -1.89, two-sided p = 0.067
+(c) Two-limit Tobit: latent leaf - centre -0.493 (s.e. 0.283, p 0.082)
+(d) Sign test: {'leaf_higher': 25, 'leaf_lower': 44, 'p_one_sided': 0.014746746765658647}
+(e) Interior decisions only: {'diff': -0.27744649716480707, 'p': 0.04721}
+(f) rounds_1_3 {'diff': -0.39639639639639646, 'p': 0.09255}
+(f) rounds_4_6 {'diff': -0.41666666666666674, 'p': 0.06615}
+(g) Within person: {'mean': -0.4139908256880734, 'median': -0.25, 'share_negative': 0.5045871559633027, 'share_positive': 0.41284403669724773}

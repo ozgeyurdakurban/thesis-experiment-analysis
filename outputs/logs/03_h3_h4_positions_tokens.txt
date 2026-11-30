@@ -1,0 +1,10 @@
+H3_leaf_minus_centre: -0.407 tokens; one-sided p (H1: < 0) = 0.030; two-sided p = 0.061; Wilcoxon p = 0.042; TOST +-1 p = 0.0035; TOST +-0.5 p = 0.331; 90% CI [-0.76, -0.05]; positive 25 / negative 44
+H4_leaf_minus_regular: +0.139 tokens; one-sided p (H1: < 0) = 0.745; two-sided p = 0.512; Wilcoxon p = 0.767; TOST +-1 p = 0.0001; TOST +-0.5 p = 0.045; 90% CI [-0.21, 0.49]; positive 36 / negative 37
+centre_minus_regular: +0.546 tokens; one-sided p (H1: < 0) = 0.983; two-sided p = 0.034; Wilcoxon p = 0.028; TOST +-1 p = 0.0384; TOST +-0.5 p = 0.572; 90% CI [0.12, 0.97]; positive 42 / negative 32
+Participant fixed effects: {'leaf_minus_centre': '-0.407 (s.e. 0.220, p 0.064)', 'leaf_minus_regular': '+0.116 (s.e. 0.205, p 0.570)', 'centre_minus_regular': '+0.523 (s.e. 0.264, p 0.048)'}
+Leaf - centre when Star is the 1st/2nd/3rd block: {1: -0.012, 2: -0.254, 3: -0.939} | linear trend -0.462 (p 0.077)
+First block: {'leaf': 6.364197530864198, 'centre': 6.376543209876543, 'regular': 7.081560283687943}
+H3_set3: -0.397, one-sided p = 0.037
+H4_set3: +0.149, one-sided p = 0.753
+
+DECISION: {'H3_rejected': True, 'H4_rejected': False} -> if H3 is rejected, its robustness is checked in 03b and H7 asks whether any CES member can explain it.

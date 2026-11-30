@@ -1,0 +1,7 @@
+K = 1 (step 5): logL -10231.95, BIC 20507.0, AIC 20479.9
+K = 2 (free sigmas): logL -10198.50, BIC 20456.3, AIC 20419.0 | type 1: sigma -3.397 (s.e. 0.616), mu -0.09, share 0.052; type 2: sigma 0.104 (s.e. 0.058), mu -1.24, share 0.948 | mean max posterior 0.99
+K = 3 (free sigmas): logL -10182.69, BIC 20440.8, AIC 20393.4 | type 1: sigma -3.192 (s.e. 0.533), mu 0.56, share 0.041; type 2: sigma 0.100 (s.e. 0.060), mu -1.15, share 0.908; type 3: sigma 0.414 (s.e. 0.494), mu -4.18, share 0.051 | mean max posterior 0.98
+K = 2 (sigma fixed at 0 and 1): logL -10215.73, BIC 20480.0, AIC 20449.5 | type 1: sigma 0.000 (s.e. fixed), mu -1.11, share 0.953; type 2: sigma 1.000 (s.e. fixed), mu -4.80, share 0.047 | mean max posterior 0.99
+Preferred number of types: BIC -> K3, AIC -> K3
+Who is in the p_main_type group (mean posterior 0.948; 95.4% above 1/2): {'female': '+0.099 (p 0.00)', 'stem': '-0.002 (p 0.96)', 'hass': '+0.037 (p 0.05)', 'z_comp3': '+0.009 (p 0.48)', 'dict_share': '+0.017 (p 0.80)'}
+Who is in the p_cd_type group (mean posterior 0.047; 4.1% above 1/2): {'female': '-0.067 (p 0.01)', 'stem': '-0.004 (p 0.88)', 'hass': '-0.031 (p 0.07)', 'z_comp3': '-0.013 (p 0.18)', 'dict_share': '+0.026 (p 0.62)'}

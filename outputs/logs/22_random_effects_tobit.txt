@@ -1,0 +1,5 @@
+Random-effects two-limit Tobit (3927 decisions, 219 people): logL -9475.03; person s.d. tau = 3.71, noise s = 3.49
+Coefficients (cluster-robust s.e.): {'const': '6.534 (0.779)', 'leaf': '0.280 (0.282)', 'centre': '0.764 (0.325)', 'cyc': '0.312 (0.215)', 'b2': '-0.859 (0.234)', 'b3': '-1.338 (0.280)', 'round_c': '-0.300 (0.044)', 'partner_adv': '-3.499 (0.901)'}
+leaf_minus_centre      -0.484 latent tokens (s.e. 0.264); two-sided p 0.067; one-sided (H1: < 0) p 0.033
+leaf_minus_regular     +0.124 latent tokens (s.e. 0.242); two-sided p 0.608; one-sided (H1: < 0) p 0.696
+centre_minus_regular   +0.608 latent tokens (s.e. 0.316); two-sided p 0.054; one-sided (H1: < 0) p 0.973

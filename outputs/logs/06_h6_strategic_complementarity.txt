@@ -1,0 +1,7 @@
+within_block: fixed effects 0.209 (s.e. 0.034, p 5.7e-10); pooled 0.338 (s.e. 0.061); controlling for own lag 0.208 (s.e. 0.033)
+all_rounds: fixed effects 0.199 (s.e. 0.031, p 1.2e-10); pooled 0.329 (s.e. 0.060); controlling for own lag 0.198 (s.e. 0.032)
+Wild cluster bootstrap p = 0.0000
+Slopes by position: {'regular': '0.259 (0.042)', 'center': '0.160 (0.063)', 'periphery': '0.161 (0.037)'} | predicted at the Leontief corner: {'regular': 0.293, 'center': 0.293, 'periphery': 0.241}
+Asymmetry: neighbours gave more -> 0.174 per token; neighbours gave less -> 0.552 per token; equality p 2.5e-14
+Leaf reacts to the observed centre 0.123 (p 0.241) and to the unobserved leaf -0.111 (p 0.206); difference p 0.051
+IV: simultaneous response -0.216 (s.e. 0.185); first-stage F = 3.78 (instruments are weak if F < 10)

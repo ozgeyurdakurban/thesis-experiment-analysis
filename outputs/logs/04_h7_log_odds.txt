@@ -1,0 +1,8 @@
+(a) Fractional logit (217 participants, 3891 decisions): D1 = 0.109 (s.e. 0.049), D2 = -0.692 (s.e. 0.033)
+(b) Participant level: D1 = 0.095, D2 = -0.732; leaf below regular for 93.5% of participants; in 72 of 74 groups (shares)
+(c) Cobb-Douglas Wald 492.8 (p 1e-107); Leontief Wald 5.18 (p 0.075); D1 = 0: p 0.0255; D2 = -log2: p 0.965; sigma (lambda = 0) = 0.002 (s.e. 0.047)
+(d) Distance to the model set J = 5.181 (simulated p 0.0440), projection (sigma, lambda) = (0.000, 0.000); intersection-union p = 0.0128
+(e) Intensity measure z_comp3 : leaf x z -0.019 (p 0.652), centre x z -0.085 (p 0.036), joint p 0.088
+(e) Intensity measure z_dict  : leaf x z -0.063 (p 0.158), centre x z -0.048 (p 0.221), joint p 0.306
+(e) Intensity measure z_loc   : leaf x z -0.072 (p 0.202), centre x z -0.084 (p 0.254), joint p 0.409
+(f) Individual sigma_i: {'median': -0.017733785700392524, 'q25': -0.37691121127488314, 'q75': 0.3494808690678325, 'share_below_1': 0.9353233830845771, 'share_at_least_05': 0.17412935323383086, 'quadrants': {'I': 0.05472636815920398, 'II': 0.009950248756218905, 'III': 0.39303482587064675, 'IV': 0.5422885572139303}}

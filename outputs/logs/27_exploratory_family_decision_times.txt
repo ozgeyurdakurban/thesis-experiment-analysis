@@ -1,0 +1,15 @@
+(a) Exploratory family on the centre's surplus (10 tests): raw / Holm / Benjamini-Hochberg
+   hurdle: centre gives more when giving                              0.0159  0.1591  0.0681
+   norm transmission (centre watched as leaf -> own centre giving)    0.0161  0.1591  0.0681
+   centre shift: last minus first Star block                          0.0204  0.1634  0.0681
+   leaf: observed centre vs unobserved leaf                           0.0507  0.3549  0.1091
+   placebo: watched centre vs unwatched leaf                          0.0592  0.3551  0.1091
+   centre shift differs by Star order                                 0.0654  0.3551  0.1091
+   hurdle: centre gives zero less often                               0.1825  0.7299  0.2607
+   leaf reacts to observed centre                                     0.2413  0.7299  0.3016
+   within-block trend of the centre surplus                           0.6037  1.0000  0.6708
+   gender difference in D1                                            0.7269  1.0000  0.7269
+(b1) Decision time relative to Control: {'cyc': '+17.5% (p 9.8e-14)', 'leaf': '+23.7% (p 1.4e-18)', 'centre': '+33.4% (p 1.4e-23)'}
+(b2) Within person, +1 s.d. of (log) decision time -> +0.271 tokens (s.e. 0.059, p 0.000)
+(b3) Centre - leaf (within person, Star block): fast decisions +0.488 (s.e. 0.379), slow decisions +0.287 (s.e. 0.297); difference p 0.677
+(b4) First round: +1 s.d. of (log) decision time -> -0.565 tokens (s.e. 0.284, p 0.047), n = 219

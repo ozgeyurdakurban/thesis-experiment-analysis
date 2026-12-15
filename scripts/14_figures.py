@@ -33,6 +33,7 @@ from src.common import load, read_json, group_table, LOG2
 
 warnings.filterwarnings("ignore")
 D, Q = load()
+D = D[D["adv_dec"] == 0].copy()   # analysis rule: only decisions entered by participants are analysed (69 recorded defaults are not choices)
 OUT = config.FIGURES
 C1, C2, C3, C4 = "#257de0", "#f47230", "#00b894", "#6a4ce2"
 INK, INK2, GRID = "#191919", "#666666", "#e6e6e6"
@@ -184,7 +185,7 @@ ax[0].set_ylim(-2, 9)
 save(fig, "fig_ch3_predictions.png")
 
 # ---- 5. H5 threshold ------------------------------------------------------------------------
-S = D[(D["treatment"] == "star") & (D["adv_dec"] == 0) & (D["partner_adv"] == 0)]
+S = D[(D["treatment"] == "star") & (D["adv_dec"] == 0)]
 Cc = S[S["pos"] == "center"][["gid", "round_number", "pid", "contribution"]].rename(columns={"pid": "pc", "contribution": "cC"})
 Ll = S[S["pos"] == "periphery"][["gid", "round_number", "pid", "contribution"]].rename(columns={"pid": "pl", "contribution": "cL"})
 Pp = Cc.merge(Ll, on=["gid", "round_number"])

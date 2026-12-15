@@ -24,6 +24,7 @@ from src.common import load, Log, save_json
 
 warnings.filterwarnings("ignore")
 D, Q = load()
+D = D[D["adv_dec"] == 0].copy()   # analysis rule: only decisions entered by participants are analysed (69 recorded defaults are not choices)
 log = Log("16_composite_robustness.txt")
 R = {}
 Qv = Q[Q["svy_invalid"] == 0].copy()
@@ -42,7 +43,7 @@ for c in channels:
 for variant in ["comp4", "comp3", "pc1"] + ["loo_" + c for c in channels]:
     Qv["zz"] = (Qv[variant] - Qv[variant].mean()) / Qv[variant].std()
     d = D.merge(Qv[["pid", "zz"]], on="pid").dropna(subset=["zz"])
-    m = smf.ols("contribution ~ zz + leaf + centre + cyc + adv_dec + partner_adv + C(block_index) + block_round + C(session_code)", d).fit(
+    m = smf.ols("contribution ~ zz + leaf + centre + cyc + partner_adv + C(block_index) + block_round + C(session_code)", d).fit(
         cov_type="cluster", cov_kwds={"groups": d["gid"]})
     R[variant] = dict(coef=m.params["zz"], se=m.bse["zz"], p=m.pvalues["zz"])
     log("%-18s +1 s.d.: %+.3f (s.e. %.3f, p %.4f)" % (variant, m.params["zz"], m.bse["zz"], m.pvalues["zz"]))

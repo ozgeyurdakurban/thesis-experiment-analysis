@@ -39,6 +39,7 @@ from src.common import load, Log, save_json, read_json, signflip, holm, group_ta
 
 warnings.filterwarnings("ignore")
 D, Q = load()
+D = D[D["adv_dec"] == 0].copy()   # analysis rule: only decisions entered by participants are analysed (69 recorded defaults are not choices)
 log = Log("11_robustness.txt")
 R = {}
 J = {k: read_json(f) for k, f in [("02", "02_h2.json"), ("03", "03_h3_h4.json"), ("04", "04_h7.json"),

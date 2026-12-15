@@ -35,11 +35,12 @@ from src.common import load, Log, save_json, signflip
 
 warnings.filterwarnings("ignore")
 D, Q = load()
+D = D[D["adv_dec"] == 0].copy()   # analysis rule: only decisions entered by participants are analysed (69 recorded defaults are not choices)
 log = Log("08_h5_threshold.txt")
 R = {}
 
 # --- Build centre-leaf pairs ----------------------------------------------------
-S = D[(D["treatment"] == "star") & (D["adv_dec"] == 0) & (D["partner_adv"] == 0)]
+S = D[(D["treatment"] == "star") & (D["adv_dec"] == 0)]
 C = S[S["pos"] == "center"][["gid", "round_number", "pid", "contribution"]].rename(columns={"pid": "p_centre", "contribution": "c_centre"})
 L = S[S["pos"] == "periphery"][["gid", "round_number", "pid", "contribution"]].rename(columns={"pid": "p_leaf", "contribution": "c_leaf"})
 P = C.merge(L, on=["gid", "round_number"])

@@ -37,7 +37,8 @@ warnings.filterwarnings("ignore")
 D, Q = load()
 log = Log("13_centre_surplus.txt")
 R = {}
-R0 = D[(D["adv_dec"] == 0) & (D["partner_adv"] == 0)].copy()
+Sall = D[D["treatment"] == "star"]                          # what participants observed, as recorded
+R0 = D[D["adv_dec"] == 0].copy()
 R0 = R0.merge(Q[["pid", "c_regular", "lo_regular"]], on="pid")
 R0["dev_reg"] = R0["contribution"] - R0["c_regular"]        # deviation from one's own regular-block average
 St = R0[R0["treatment"] == "star"].copy()
@@ -56,8 +57,8 @@ log("(2) Inside the Star block: centre x round %+.3f (s.e. %.3f, p %.3f)" % (m2.
 # (3) Norm transmission: for every round in which a person is the centre, average what
 #     she SAW the centre give in her earlier rounds as a leaf (same block).
 St = St.sort_values(["pid", "round_number"])
-centre_by_round = St[St["pos"] == "center"].set_index(["gid", "round_number"])["contribution"]
-leaf_rows = St[St["pos"] == "periphery"][["gid", "round_number", "pid", "contribution"]]
+centre_by_round = Sall[Sall["pos"] == "center"].set_index(["gid", "round_number"])["contribution"]
+leaf_rows = Sall[Sall["pos"] == "periphery"][["gid", "round_number", "pid", "contribution"]]
 St["centre_now"] = [centre_by_round.get((g, r), np.nan) for g, r in zip(St["gid"], St["round_number"])]
 obs = []
 for pid, a in St.groupby("pid"):

@@ -33,13 +33,14 @@ from src.common import load, Log, save_json, wild_boot_p, group_table, LOG2
 
 warnings.filterwarnings("ignore")
 D, Q = load()
+D = D[D["adv_dec"] == 0].copy()   # analysis rule: only decisions entered by participants are analysed (69 recorded defaults are not choices)
 log = Log("24_session_level_inference.txt")
 R = {"wild_session": {}, "exact_session": {}}
 D = D.copy()
 D["star"] = D["leaf"] + D["centre"]
 D["cyc_plus_half_leaf"] = D["cyc"] + 0.5 * D["leaf"]        # makes the 'leaf' coefficient = leaf - regular
 D["cyc_plus_half_centre"] = D["cyc"] + 0.5 * D["centre"]    # makes the 'centre' coefficient = centre - regular
-base = " + C(block_index) + block_round + adv_dec + partner_adv + C(pid)"
+base = " + C(block_index) + block_round + partner_adv + C(pid)"
 specs = {
     # with 'star' and 'leaf' as regressors, the coefficient on 'leaf' is (leaf effect - centre effect)
     "H3 leaf - centre": ("contribution ~ leaf + star + cyc" + base, "leaf", D),
@@ -49,9 +50,9 @@ specs = {
 }
 Qz = Q[["pid", "z_comp3"]]
 DH1 = D.merge(Qz, on="pid", how="left").dropna(subset=["z_comp3"])
-specs["H1 composite (+1 s.d.)"] = ("contribution ~ z_comp3 + leaf + centre + cyc + adv_dec + partner_adv + C(block_index) + block_round + C(session_code)",
+specs["H1 composite (+1 s.d.)"] = ("contribution ~ z_comp3 + leaf + centre + cyc + partner_adv + C(block_index) + block_round + C(session_code)",
                                    "z_comp3", DH1)
-X6 = D[(D["round_number"] > 1) & (D["adv_dec"] == 0) & (D["lag_adv_any"] == 0) & (D["lag_same_block"] == 1)]
+X6 = D[(D["round_number"] > 1) & (D["adv_dec"] == 0) & (D["lag_same_block"] == 1)]
 specs["H6 slope (person FE)"] = ("contribution ~ lag_nbr_mean + leaf + centre + cyc + C(block_index) + block_round + C(pid)", "lag_nbr_mean", X6)
 
 for name, (formula, coef, data) in specs.items():

@@ -30,6 +30,7 @@ from src.common import load, Log, save_json, group_table, signflip, wild_boot_p
 
 warnings.filterwarnings("ignore")
 D, Q = load()
+D = D[D["adv_dec"] == 0].copy()   # analysis rule: only decisions entered by participants are analysed (69 recorded defaults are not choices)
 log = Log("03b_h3_robustness.txt")
 R = {}
 S = D[D["treatment"] == "star"].copy()
@@ -45,7 +46,7 @@ log("(a) Leave one session out: difference from %.3f to %.3f; one-sided p from %
     % (diffs.min(), diffs.max(), ps.min(), ps.max(), (ps < .05).sum(), len(ps)))
 
 # (b) wild cluster bootstrap (Star block; the coefficient on 'leaf' compares leaf with centre)
-p_wild, t0 = wild_boot_p("contribution ~ leaf + C(block_index) + block_round + adv_dec + partner_adv + C(session_code)", S, "leaf", B=1999)
+p_wild, t0 = wild_boot_p("contribution ~ leaf + C(block_index) + block_round + partner_adv + C(session_code)", S, "leaf", B=1999)
 R["wild_bootstrap_star"] = dict(t=t0, p_two_sided=p_wild)
 log("(b) Wild cluster bootstrap: t = %.2f, two-sided p = %.3f" % (t0, p_wild))
 

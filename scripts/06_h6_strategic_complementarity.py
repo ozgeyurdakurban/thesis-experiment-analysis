@@ -36,7 +36,7 @@ log = Log("06_h6_strategic_complementarity.txt")
 R = {}
 
 # Rounds 2-18 with a valid previous round (no advanced decision now or before)
-X = D[(D["round_number"] > 1) & (D["adv_dec"] == 0) & (D["lag_adv_any"] == 0)].copy()
+X = D[(D["round_number"] > 1) & (D["adv_dec"] == 0) & (D["own_lag_adv"] == 0)].copy()
 Xb = X[X["lag_same_block"] == 1]            # previous round in the same block (same network)
 
 # --- Main estimates -----------------------------------------------------------
@@ -86,11 +86,11 @@ log("Asymmetry: neighbours gave more -> %.3f per token; neighbours gave less -> 
 # --- Does the leaf react to whom she can observe? (exploratory) -------------------
 # A leaf learns only the centre's contribution. Compare her reaction to the centre
 # of the previous round (observed) with her reaction to the third player (not observed).
-St = D[D["treatment"] == "star"][["gid", "round_number", "block_index", "block_round", "pid", "pos", "contribution"]]
+St = D[D["treatment"] == "star"][["gid", "round_number", "block_index", "block_round", "pid", "pos", "contribution", "adv_dec"]]
 prev = St.copy()
 prev["round_number"] += 1                                     # shift: last round's values now sit on this round
 prev_c = prev[prev["pos"] == "center"][["gid", "round_number", "pid", "contribution"]].rename(columns={"pid": "pid_centre_prev", "contribution": "centre_prev"})
-leaf_now = St[St["pos"] == "periphery"].merge(prev_c, on=["gid", "round_number"])
+leaf_now = St[(St["pos"] == "periphery") & (St["adv_dec"] == 0)].merge(prev_c, on=["gid", "round_number"])
 leaf_now = leaf_now[leaf_now["pid"] != leaf_now["pid_centre_prev"]]          # she was a leaf last round too
 third = prev[["gid", "round_number", "pid", "contribution"]].rename(columns={"pid": "pid3", "contribution": "unobserved_prev"})
 leaf_now = leaf_now.merge(third, on=["gid", "round_number"])
@@ -114,7 +114,7 @@ def neighbour_average(row, col):
     vals = [QQ.loc[pid_of[(row["gid"], k)], col] for k in ids]
     vals = [v for v in vals if not pd.isna(v)]
     return np.mean(vals) if vals else np.nan
-Z = D[(D["adv_dec"] == 0) & (D["partner_adv"] == 0)].copy()
+Z = D[D["adv_dec"] == 0].copy()
 Z["nb_comp"] = Z.apply(lambda r: neighbour_average(r, "comp3"), axis=1)
 Z["nb_dict"] = Z.apply(lambda r: neighbour_average(r, "dict_share"), axis=1)
 Z = Z.merge(Q[["pid", "comp3", "dict_share"]], on="pid").dropna(subset=["nb_comp", "nb_dict", "comp3", "dict_share"])

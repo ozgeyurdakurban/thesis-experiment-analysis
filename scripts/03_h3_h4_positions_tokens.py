@@ -25,6 +25,7 @@ from src.common import load, Log, save_json, group_table, signflip, ttest1, wilc
 
 warnings.filterwarnings("ignore")
 D, Q = load()
+D = D[D["adv_dec"] == 0].copy()   # analysis rule: only decisions entered by participants are analysed (69 recorded defaults are not choices)
 log = Log("03_h3_h4_positions_tokens.txt")
 R = {}
 GC = group_table(D, "contribution")
@@ -46,7 +47,7 @@ for key, a, b in [("H3_leaf_minus_centre", "periphery", "center"),
         f"TOST +-1 p = {p1:.4f}; TOST +-0.5 p = {p05:.3f}; 90% CI [{lo:.2f}, {hi:.2f}]; positive {int((v>0).sum())} / negative {int((v<0).sum())}")
 
 # --- Regression that controls for the period (block) effect ----------------------
-m = smf.ols("contribution ~ leaf + centre + cyc + C(block_index) + block_round + adv_dec + partner_adv + C(pid)", D).fit(
+m = smf.ols("contribution ~ leaf + centre + cyc + C(block_index) + block_round + partner_adv + C(pid)", D).fit(
     cov_type="cluster", cov_kwds={"groups": D["gid"]})
 t_lc = m.t_test("leaf - centre = 0")
 t_lr = m.t_test("leaf - 0.5*cyc = 0")          # leaf minus the average of Control and Cycle

@@ -14,11 +14,11 @@ Two factors (promax pattern loadings; factor correlation 0.74):
    pt_b10 +0.51  +0.01
 Likelihood ratio, 2 vs 1 factor: 64.6 (df 9, p 1.7e-10)
 Factor 1 items: ['pt_b1', 'pt_b2', 'pt_b3', 'pt_b4', 'pt_b5', 'pt_b6', 'pt_b7', 'pt_b10'] | Factor 2 items: ['pt_b8', 'pt_b9']
-H1 with factor scores (+1 s.d.): {'F1': '+0.338 (s.e. 0.209, p 0.1066)', 'F2': '+0.286 (s.e. 0.226, p 0.2056)'}
-Centre - leaf (within person) 0.396; change per +1 s.d. of B6 ('being noticed does not matter') +0.174 (s.e. 0.269, p 0.518)
+H1 with factor scores (+1 s.d.): {'F1': '+0.338 (s.e. 0.209, p 0.1066)', 'F2': '+0.286 (s.e. 0.226, p 0.2055)'}
+Centre - leaf (within person) 0.415; change per +1 s.d. of B6 ('being noticed does not matter') +0.182 (s.e. 0.266, p 0.496)
 Mean Star contribution by B6 (0 = below median, 1 = at/above):
 pos      center  periphery
 b6_high                   
-0.0       6.569      6.189
-1.0       6.975      6.566
+0.0       6.521      6.150
+1.0       6.980      6.533
 Person-level D1 on B6: +0.042 per scale point (p 0.102), n = 203

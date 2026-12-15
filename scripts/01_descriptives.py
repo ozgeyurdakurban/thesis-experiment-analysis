@@ -47,13 +47,13 @@ log("\n=== 1.2 Distribution of contributions (entered decisions)"); log(R["distr
 # --- 1.3 Contributions and giving shares by position ----------------------------
 rows = []
 for p in ["control", "cycle", "center", "periphery"]:
-    a, b = D[D["pos"] == p], R0[R0["pos"] == p]
+    a, b = R0[R0["pos"] == p], R0[R0["pos"] == p]
     rows.append(dict(position=p, n=len(a), mean=a["contribution"].mean(), sd=a["contribution"].std(),
                      zero=(b["contribution"] == 0).mean(), full=(b["contribution"] == 15).mean(), giving_share=b["share"].mean()))
 T = pd.DataFrame(rows)
 log("\n=== 1.3 By position"); log(T.round(3).to_string())
 R["by_position"] = T.set_index("position").to_dict("index")
-GC, GS = group_table(D, "contribution"), group_table(R0, "share")     # group-level averages
+GC, GS = group_table(R0, "contribution"), group_table(R0, "share")     # group-level averages
 cols = ["control", "cycle", "regular", "center", "periphery"]
 R["group_means_tokens"] = GC[cols].mean().to_dict()
 R["group_means_share"] = GS[cols].mean().to_dict()
@@ -62,15 +62,15 @@ log("Group-level means, giving share:", GS[cols].mean().round(4).to_dict())
 
 # --- 1.4 How do contributions evolve over the game? ----------------------------
 zero_by_round = R0.groupby("round_number")["contribution"].apply(lambda s: (s == 0).mean())
-R["dynamics"] = dict(first3=float(D[D["round_number"] <= 3]["contribution"].mean()), last3=float(D[D["round_number"] >= 16]["contribution"].mean()),
+R["dynamics"] = dict(first3=float(R0[R0["round_number"] <= 3]["contribution"].mean()), last3=float(R0[R0["round_number"] >= 16]["contribution"].mean()),
                      zero_round1=float(zero_by_round.iloc[0]), zero_round18=float(zero_by_round.iloc[-1]),
-                     by_block=D.groupby("block_index")["contribution"].mean().to_dict(),
-                     by_round_in_block=D.groupby("block_round")["contribution"].mean().to_dict())
+                     by_block=R0.groupby("block_index")["contribution"].mean().to_dict(),
+                     by_round_in_block=R0.groupby("block_round")["contribution"].mean().to_dict())
 log("\n=== 1.4 Dynamics"); log(R["dynamics"])
 
 # --- 1.5 Do sessions differ? Variance decomposition ----------------------------
-session_means = D.groupby("session_code")["contribution"].mean()
-group_means = D.groupby(["session_code", "gid"])["contribution"].mean().reset_index()
+session_means = R0.groupby("session_code")["contribution"].mean()
+group_means = R0.groupby(["session_code", "gid"])["contribution"].mean().reset_index()
 kw = stats.kruskal(*[x["contribution"].values for _, x in group_means.groupby("session_code")])
 # Mixed model: contribution = overall mean + session effect + group effect + person effect + noise
 mm = smf.mixedlm("contribution ~ 1", R0, groups=R0["session_code"], re_formula="1",

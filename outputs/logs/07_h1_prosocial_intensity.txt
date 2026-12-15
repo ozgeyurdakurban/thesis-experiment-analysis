@@ -1,6 +1,6 @@
-Own z_dict   : +0.355 (s.e. 0.194, p 0.0674; wild p 0.0951) | first round +0.510 (p 0.0687)
+Own z_dict   : +0.355 (s.e. 0.194, p 0.0673; wild p 0.0951) | first round +0.510 (p 0.0687)
 Own z_dictlo : +0.355 (s.e. 0.196, p 0.0699; wild p 0.0971) | first round +0.569 (p 0.0382)
-Own dict_full: +0.612 (s.e. 0.352, p 0.0817; wild p 0.1011) | first round +1.270 (p 0.0058)
+Own dict_full: +0.612 (s.e. 0.352, p 0.0816; wild p 0.1011) | first round +1.270 (p 0.0058)
 Own z_comp3  : +0.662 (s.e. 0.179, p 0.0002; wild p 0.0020) | first round +0.835 (p 0.0013)
 Own z_comp4  : +0.694 (s.e. 0.186, p 0.0002; wild p 0.0010) | first round +0.893 (p 0.0007)
 Entered together: dictator +0.198 (p 0.286), composite +0.610 (p 0.0009)

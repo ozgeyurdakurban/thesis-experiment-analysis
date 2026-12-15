@@ -32,6 +32,7 @@ from src.common import load, Log, save_json, holm, LOG2
 
 warnings.filterwarnings("ignore")
 D, Q = load()
+D = D[D["adv_dec"] == 0].copy()   # analysis rule: only decisions entered by participants are analysed (69 recorded defaults are not choices)
 log = Log("26_heterogeneity.txt")
 R = {}
 Qh = Q[["pid", "female", "stem", "hass", "year_of_study", "z_comp3", "risk"]].copy()
@@ -58,7 +59,7 @@ for var, label in splits.items():
                             ("centre_minus_regular", "centre + leaf + cyc_hc", "centre")]:
         d["cyc_hl"], d["cyc_hc"] = d["cyc"] + 0.5 * d["leaf"], d["cyc"] + 0.5 * d["centre"]
         terms = rhs.split(" + ")
-        f = "contribution ~ " + " + ".join(terms + [f"{t}:h" for t in terms]) + " + C(block_index) + block_round + adv_dec + partner_adv + C(pid)"
+        f = "contribution ~ " + " + ".join(terms + [f"{t}:h" for t in terms]) + " + C(block_index) + block_round + partner_adv + C(pid)"
         m = smf.ols(f, d).fit(cov_type="cluster", cov_kwds={"groups": d["gid"]})
         b0, bi = m.params[coef], m.params[f"{coef}:h"]
         V = m.cov_params()

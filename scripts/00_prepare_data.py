@@ -118,6 +118,9 @@ D["lag2_nbr_mean"] = D.groupby("pid")["nbr_mean"].shift(2)
 D["lag_same_block"] = (D.groupby("pid")["block_index"].shift(1) == D["block_index"]) * 1
 D["lag2_same_block"] = (D.groupby("pid")["block_index"].shift(2) == D["block_index"]) * 1
 D["lag_adv_any"] = D.groupby("pid")["partner_adv"].shift(1).fillna(0) + D.groupby("pid")["adv_dec"].shift(1).fillna(0)
+D["own_lag_adv"] = D.groupby("pid")["adv_dec"].shift(1).fillna(0)          # own previous decision was not entered
+D.loc[D["own_lag_adv"] == 1, "lag_own"] = np.nan                            # a recorded default is not a lagged choice
+D.loc[D.groupby("pid")["adv_dec"].shift(2).fillna(0) == 1, "lag2_own"] = np.nan
 # "Adaptive" full income: neighbours are expected to give what they gave last round
 D["W_lag"] = e + D["mp"] * D["lag_nbr_mean"] * (D["neighborhood_size"] - 1)
 

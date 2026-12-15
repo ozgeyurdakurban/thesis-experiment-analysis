@@ -45,6 +45,7 @@ from src.common import load, Log, save_json
 
 warnings.filterwarnings("ignore")
 D, Q = load()
+D = D[D["adv_dec"] == 0].copy()   # analysis rule: only decisions entered by participants are analysed (69 recorded defaults are not choices)
 log = Log("28_likert_factor_structure.txt")
 R = {}
 items = [f"pt_b{i}" for i in range(1, 11)]
@@ -125,13 +126,13 @@ log("Factor 1 items:", R["F1_items"], "| Factor 2 items:", R["F2_items"])
 
 # --- H1 with factor scores ---------------------------------------------------------------------
 DD = D.merge(Qv[["pid", "F1", "F2"]], on="pid").dropna(subset=["F1", "F2"])
-m = smf.ols("contribution ~ F1 + F2 + leaf + centre + cyc + adv_dec + partner_adv + C(block_index) + block_round + C(session_code)", DD).fit(
+m = smf.ols("contribution ~ F1 + F2 + leaf + centre + cyc + partner_adv + C(block_index) + block_round + C(session_code)", DD).fit(
     cov_type="cluster", cov_kwds={"groups": DD["gid"]})
 R["H1_factors"] = {k: dict(coef=m.params[k], se=m.bse[k], p=m.pvalues[k]) for k in ["F1", "F2"]}
 log("H1 with factor scores (+1 s.d.):", {k: "%+.3f (s.e. %.3f, p %.4f)" % (v["coef"], v["se"], v["p"]) for k, v in R["H1_factors"].items()})
 
 # --- Visibility check with item B6 ---------------------------------------------------------------
-S = D[(D["treatment"] == "star") & (D["adv_dec"] == 0) & (D["partner_adv"] == 0)].drop(columns=items).merge(
+S = D[(D["treatment"] == "star") & (D["adv_dec"] == 0)].drop(columns=items).merge(
     Qv[["pid", "pt_b6", "F1", "F2"]], on="pid")
 S["b6_high"] = (S["pt_b6"] >= S["pt_b6"].median()).astype(float)
 S["z_b6"] = (S["pt_b6"] - Qv["pt_b6"].mean()) / Qv["pt_b6"].std()

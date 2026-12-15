@@ -41,6 +41,7 @@ from src.common import load, Log, save_json, LOG2
 
 warnings.filterwarnings("ignore")
 D, Q = load()
+D = D[D["adv_dec"] == 0].copy()   # analysis rule: only decisions entered by participants are analysed (69 recorded defaults are not choices)
 log = Log("10_within_subject_validity.txt")
 R = {}
 rng = np.random.default_rng(5)

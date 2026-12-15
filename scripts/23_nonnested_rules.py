@@ -42,10 +42,11 @@ from src.common import load, Log, save_json
 
 warnings.filterwarnings("ignore")
 D, Q = load()
+D = D[D["adv_dec"] == 0].copy()   # analysis rule: only decisions entered by participants are analysed (69 recorded defaults are not choices)
 log = Log("23_nonnested_rules.txt")
 R = {}
 E = 15.0
-U = D[(D["adv_dec"] == 0) & (D["lag_same_block"] == 1) & (D["lag_adv_any"] == 0)].copy()
+U = D[(D["adv_dec"] == 0) & (D["lag_same_block"] == 1)].copy()
 reg = U[U["pos3"] == "regular"]
 star = U[U["treatment"] == "star"].copy()
 

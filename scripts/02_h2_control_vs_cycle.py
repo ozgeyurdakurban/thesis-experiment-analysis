@@ -25,6 +25,7 @@ from src.common import load, Log, save_json, group_table, signflip, ttest1, wilc
 
 warnings.filterwarnings("ignore")
 D, Q = load()
+D = D[D["adv_dec"] == 0].copy()   # analysis rule: only decisions entered by participants are analysed (69 recorded defaults are not choices)
 R0 = D[D["adv_dec"] == 0]
 log = Log("02_h2_control_vs_cycle.txt")
 R = {}
@@ -48,11 +49,11 @@ for name, G, wide, narrow in [("tokens", group_table(D, "contribution"), 1.0, 0.
 # (her generosity, her understanding...), so only her own change between the
 # two blocks is used. Block and round indicators absorb the decline over time.
 X = D[D["treatment"] != "star"].copy()
-m = smf.ols("contribution ~ cyc + C(block_index) + block_round + adv_dec + partner_adv + C(pid)", X).fit(
+m = smf.ols("contribution ~ cyc + C(block_index) + block_round + partner_adv + C(pid)", X).fit(
     cov_type="cluster", cov_kwds={"groups": X["gid"]})
 R["fixed_effects"] = dict(coef=m.params["cyc"], se=m.bse["cyc"], p=m.pvalues["cyc"])
 log("Participant fixed effects: Cycle %+.3f (s.e. %.3f, p %.3f)" % (m.params["cyc"], m.bse["cyc"], m.pvalues["cyc"]))
-p_wild, _ = wild_boot_p("contribution ~ cyc + C(block_index) + block_round + adv_dec + partner_adv + C(session_code)", X, "cyc")
+p_wild, _ = wild_boot_p("contribution ~ cyc + C(block_index) + block_round + partner_adv + C(session_code)", X, "cyc")
 R["wild_bootstrap_p"] = p_wild
 log("Wild cluster bootstrap p = %.3f" % p_wild)
 

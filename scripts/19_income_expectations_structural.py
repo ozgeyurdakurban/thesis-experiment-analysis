@@ -38,9 +38,10 @@ from src.structural import Model, BASE_FIX, chibar_p
 
 warnings.filterwarnings("ignore")
 D, Q = load()
+D = D[D["adv_dec"] == 0].copy()   # analysis rule: only decisions entered by participants are analysed (69 recorded defaults are not choices)
 log = Log("19_income_expectations.txt")
 R = {}
-S = D[(D["adv_dec"] == 0) & (D["lag_same_block"] == 1) & (D["lag_adv_any"] == 0)].copy()   # same decisions for all three
+S = D[(D["adv_dec"] == 0) & (D["lag_same_block"] == 1)].copy()   # same decisions for all three
 fits, ll_person, models = {}, {}, {}
 for income in ["current", "lagged", "endowment"]:
     M = Model(S, income=income)

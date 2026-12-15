@@ -31,13 +31,15 @@ from src.common import load, Log, save_json, wild_boot_p, LOG2
 
 warnings.filterwarnings("ignore")
 D, Q = load()
+Dall = D.copy()                     # every seat, to locate neighbours
+D = D[D["adv_dec"] == 0].copy()   # analysis rule: only decisions entered by participants are analysed (69 recorded defaults are not choices)
 log = Log("07_h1_prosocial_intensity.txt")
 R = {}
 Qz = Q.copy()
 Qz["z_dict"] = (Qz["dict_share"] - Qz["dict_share"].mean()) / Qz["dict_share"].std()
 Qz["z_dictlo"] = (Qz["dict_lo"] - Qz["dict_lo"].mean()) / Qz["dict_lo"].std()
 DD = D.merge(Qz[["pid", "z_dict", "z_dictlo", "z_comp3", "z_comp4", "dict_full"]], on="pid", how="left")
-formula = "contribution ~ {v} + leaf + centre + cyc + adv_dec + partner_adv + C(block_index) + block_round + C(session_code)"
+formula = "contribution ~ {v} + leaf + centre + cyc + partner_adv + C(block_index) + block_round + C(session_code)"
 
 # --- Own intensity -------------------------------------------------------------
 R["own"] = {}
@@ -78,7 +80,7 @@ log("Invariance: slope %.3f (s.e. %.3f), slope = 1 p %.2g (n = %d); levels imply
        R["invariance"]["sigma_implied_by_levels"], R["invariance"]["share_dictator"], R["invariance"]["share_game"]))
 
 # --- Network part: intensity of linked partners ------------------------------------
-pid_of = D.drop_duplicates("pid").set_index(["gid", "id_in_group"])["pid"]
+pid_of = Dall.drop_duplicates("pid").set_index(["gid", "id_in_group"])["pid"]
 QQ = Qz.set_index("pid")
 def linked(row):
     if pd.isna(row["neighbor1_id"]):
@@ -86,7 +88,7 @@ def linked(row):
     return [int(k) for k in (row["neighbor1_id"], row["neighbor2_id"]) if not pd.isna(k)]
 def not_linked(row):
     return [k for k in (1, 2, 3) if k != row["id_in_group"] and k not in linked(row)]
-X = DD[(DD["adv_dec"] == 0) & (DD["adv_grp"] == 0)].copy()
+X = DD[(DD["adv_dec"] == 0)].copy()
 R["cross_effect"] = {}
 for col in ["z_dict", "z_comp3"]:
     X["nb_" + col] = X.apply(lambda r: np.nanmean([QQ.loc[pid_of[(r["gid"], k)], col] for k in linked(r)]), axis=1)

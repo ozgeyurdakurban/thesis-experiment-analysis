@@ -106,6 +106,23 @@ data/                     EMPTY in the public repository (see the note above)
 | `29_key_player_counterfactual.py` | **new**: who should sit at the centre? Leontief equilibrium under each assignment |
 | `30_paper_tables_figures.py` | extra numbers and the centre-role figure for the working paper (price elasticity, Leontief proportion, two-sided power table) |
 
+### Analysis rule for decisions that were not entered
+
+In one session (ckrw9p0v) the experimenter advanced participants who did not respond, and the software
+recorded a contribution of zero for them: 69 of the 3,996 group-round entries, in two groups. Three of the
+222 participants never completed the consent screen and entered no decision (54 entries); two others had
+15 decisions advanced. The analysis uses one rule throughout:
+
+- A recorded default is not a choice. Every statistic of contributions (means, group-level tests,
+  regressions, fractional logit, structural likelihood) uses the 3,927 decisions entered by 219 participants.
+  A participant's own lagged contribution is missing when her previous decision was not entered.
+- The recorded zeros are what the partners observed and were paid on, so they stay in the partners'
+  neighbourhood contributions, full income, earnings and observed history. No entered decision is dropped
+  because a partner's decision was not entered; regressions include an indicator for such rounds.
+- Statistics that need all three decisions of a group-round (social efficiency, within-group dispersion)
+  use the group-rounds in which all three were entered (72 groups).
+- Robustness: every result is re-estimated on the 72 groups in which every decision was entered.
+
 ## 4. How to run
 
 1. Install Python 3.10 or newer, then the packages: `pip install -r requirements.txt`

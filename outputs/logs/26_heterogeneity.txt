@@ -11,7 +11,7 @@
 [hass] humanities/social (1) vs other (0) (n = 46 / 172)
    leaf_minus_centre      group 0: -0.445 (s.e. 0.248) | group 1: -0.307 (s.e. 0.538) | difference p 0.818
    leaf_minus_regular     group 0: -0.050 (s.e. 0.218) | group 1: +0.682 (s.e. 0.502) | difference p 0.180
-   centre_minus_regular   group 0: +0.395 (s.e. 0.281) | group 1: +0.989 (s.e. 0.514) | difference p 0.263
+   centre_minus_regular   group 0: +0.395 (s.e. 0.281) | group 1: +0.989 (s.e. 0.513) | difference p 0.263
    log odds: D1 0.063 vs 0.222 (p 0.114); D2 -0.752 vs -0.553 (p 0.023) -> sigma(lambda = 0) -0.09 vs 0.20
 [senior] years 3-4 (1) vs 1-2 (0) (n = 150 / 68)
    leaf_minus_centre      group 0: -0.515 (s.e. 0.359) | group 1: -0.371 (s.e. 0.278) | difference p 0.749
@@ -21,7 +21,7 @@
 [high_comp] composite above median (1) vs below (0) (n = 109 / 109)
    leaf_minus_centre      group 0: -0.661 (s.e. 0.327) | group 1: -0.171 (s.e. 0.288) | difference p 0.251
    leaf_minus_regular     group 0: -0.007 (s.e. 0.298) | group 1: +0.214 (s.e. 0.257) | difference p 0.548
-   centre_minus_regular   group 0: +0.653 (s.e. 0.350) | group 1: +0.385 (s.e. 0.315) | difference p 0.495
+   centre_minus_regular   group 0: +0.653 (s.e. 0.350) | group 1: +0.385 (s.e. 0.314) | difference p 0.494
    log odds: D1 0.121 vs 0.080 (p 0.531); D2 -0.739 vs -0.676 (p 0.435) -> sigma(lambda = 0) -0.07 vs 0.02
 [high_risk] risk above median (1) vs below (0) (n = 56 / 162)
    leaf_minus_centre      group 0: -0.368 (s.e. 0.257) | group 1: -0.554 (s.e. 0.468) | difference p 0.730

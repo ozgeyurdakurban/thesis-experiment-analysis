@@ -125,7 +125,7 @@ for zv, sample in [("z_comp3", x2), ("z_dict", x2), ("z_loc", x2[x2["treatment"]
     form = "share ~ leaf + centre + lz + cz + partner_adv + C(block_index) + block_round + C(pid)" + (" + cyc" if zv != "z_loc" else "")
     f = smf.glm(form, dd, family=sm.families.Binomial()).fit(cov_type="cluster", cov_kwds={"groups": dd["gid"]})
     R["independence"][zv] = dict(leaf_x=f.params["lz"], p_leaf_x=f.pvalues["lz"], centre_x=f.params["cz"], p_centre_x=f.pvalues["cz"],
-                                 p_joint=float(f.wald_test("lz = 0, cz = 0", scalar=True).pvalue))
+                                 p_joint=float(stats.chi2.sf(float(f.params[["lz", "cz"]].values @ np.linalg.inv(f.cov_params().loc[["lz", "cz"], ["lz", "cz"]].values) @ f.params[["lz", "cz"]].values), 2)))   # joint Wald (chi2) on the two interactions
     log("(e) Intensity measure %-8s: leaf x z %+.3f (p %.3f), centre x z %+.3f (p %.3f), joint p %.3f"
         % (zv, f.params["lz"], f.pvalues["lz"], f.params["cz"], f.pvalues["cz"], R["independence"][zv]["p_joint"]))
 

@@ -37,6 +37,7 @@ from src.common import load, Log, save_json, read_json, group_table, LOG2
 
 warnings.filterwarnings("ignore")
 D, Q = load()
+D = D[D["adv_dec"] == 0].copy()   # analysis rule: only decisions entered by participants are analysed (69 recorded defaults are not choices)
 log = Log("12_predictions_power_altruism.txt")
 R = {}
 e, b = config.ENDOWMENT, config.BETA

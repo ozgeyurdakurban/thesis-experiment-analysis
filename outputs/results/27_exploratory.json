@@ -3,12 +3,12 @@
   "norm transmission (centre watched as leaf -> own centre giving)": {
    "raw": 0.019507127555107306,
    "holm": 0.17556414799596576,
-   "bh": 0.06808780721083517
+   "bh": 0.06808860479034208
   },
   "placebo: watched centre vs unwatched leaf": {
    "raw": 0.05963082009919468,
    "holm": 0.36721854777682156,
-   "bh": 0.10906239316800237
+   "bh": 0.10906239318922938
   },
   "within-block trend of the centre surplus": {
    "raw": 0.45814958526552074,
@@ -28,27 +28,27 @@
   "leaf: observed centre vs unobserved leaf": {
    "raw": 0.052459792539545934,
    "holm": 0.36721854777682156,
-   "bh": 0.10906239316800237
+   "bh": 0.10906239318922938
   },
   "hurdle: centre gives more when giving": {
    "raw": 0.01591188454357357,
    "holm": 0.15911884543573568,
-   "bh": 0.06808780721083517
+   "bh": 0.06808860479034208
   },
   "hurdle: centre gives zero less often": {
-   "raw": 0.18246917079479352,
-   "holm": 0.7298766831791741,
-   "bh": 0.26067024399256217
+   "raw": 0.18246917079525204,
+   "holm": 0.7298766831810082,
+   "bh": 0.2606702439932172
   },
   "centre shift differs by Star order": {
-   "raw": 0.06543743590080142,
+   "raw": 0.06543743591353762,
    "holm": 0.36721854777682156,
-   "bh": 0.10906239316800237
+   "bh": 0.10906239318922938
   },
   "centre shift: last minus first Star block": {
-   "raw": 0.020426342163250552,
+   "raw": 0.020426581437102624,
    "holm": 0.17556414799596576,
-   "bh": 0.06808780721083517
+   "bh": 0.06808860479034208
   }
  },
  "time_by_position": {

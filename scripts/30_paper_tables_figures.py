@@ -131,7 +131,7 @@ ax[0].errorbar(range(3), vals, 1.96 * np.array(ses), fmt="none", color=INK, caps
 ax[0].axhline(0, color=INK2, lw=.6)
 ax[0].set_xticks(range(3))
 ax[0].set_xticklabels(["Star first", "Star second", "Star third"])
-ax[0].set_ylabel("Centre shift $\\psi$ (log odds)")
+ax[0].set_ylabel("Centre shift $\\xi$ (log odds)")
 ax[0].set_title("(a) The centre's surplus grows with experience", fontsize=10, loc="left")
 ax[0].grid(axis="x", visible=False)
 # (b) norm transmission, binned
